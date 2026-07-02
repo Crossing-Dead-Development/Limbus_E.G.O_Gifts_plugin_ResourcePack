@@ -1,0 +1,6 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "gifts:item/clear_mirror_calm_water"
+    }
+}

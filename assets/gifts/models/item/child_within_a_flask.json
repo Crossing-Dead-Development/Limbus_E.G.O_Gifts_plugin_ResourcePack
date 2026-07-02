@@ -1,0 +1,6 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "gifts:item/child_within_a_flask"
+    }
+}
